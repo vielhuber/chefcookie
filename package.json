@@ -1,6 +1,6 @@
 {
     "name": "chefcookie",
-    "version": "3.1.9",
+    "version": "3.2.0",
     "main": "./_build/script.js",
     "module": "./_build/script.mjs",
     "exports": {
@@ -44,12 +44,12 @@
     },
     "devDependencies": {
         "@prettier/plugin-php": ">=0.26",
-        "cypress": "^16.3.0",
-        "npm-run-all2": "^9.0.4",
+        "cypress": "^16.5.1",
+        "npm-run-all2": "^9.1.0",
         "prettier": ">=3",
         "start-server-and-test": "^3.0.13",
-        "terser": "^5.51.2",
-        "vite": "^8.3.8"
+        "terser": "^5.51.4",
+        "vite": "^8.4.2"
     },
     "overrides": {
         "@babel/core": "^7.29.7",
