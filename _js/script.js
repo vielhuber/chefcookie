@@ -2372,6 +2372,13 @@ export default class chefcookie {
         if (/HeadlessChrome|HeadlessChromium|Lighthouse|PTST/.test(navigator.userAgent)) {
             return true;
         }
+        if (
+            typeof window.__nativePromise === 'function' &&
+            typeof window.__ElementMatches === 'function' &&
+            typeof window.__HTMLElementBoundingClientRect === 'function'
+        ) {
+            return true;
+        }
         if (navigator.webdriver) {
             return true;
         }
